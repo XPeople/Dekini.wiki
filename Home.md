@@ -1,15 +1,15 @@
 
-## Welcome to Newco
+### Welcome to Newco
 
-## Version Control
+### Version Control
 [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) version 2.1.4
 
-## Master branch
+### Master branch
 
-## Development tools
+### Development tools
 - [Postgres](http://www.postgresql.org/)
 - [Heroku](https://www.heroku.com/about)
 - [Ruby on Rails](http://rubyonrails.org/) version 4.2.4
 
 
-## System Requirements
+### System Requirements
