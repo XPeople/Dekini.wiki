@@ -5,8 +5,8 @@
  [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) version 2.1.4
 
 ##### Master Branch
-All updates are committed into individual branches and later approved and merged with the master 
-after thorough examination.
+All updates are committed into individual branches and later approved and merged 
+with the master after thorough examination.
 
 ### Development Tools
 - [Postgres](http://www.postgresql.org/)
