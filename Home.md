@@ -14,4 +14,6 @@ with the master after thorough examination.
 - [Ruby on Rails](http://rubyonrails.org/) version 4.2.4
 
 
-### System Requirements
+### System Requirements(OS)
+- 64 bit Linux/Ubuntu
+- Windows
