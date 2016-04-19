@@ -1,5 +1,6 @@
 
-# Welcome to Newco
+# Welcome to Dekini frontend with Ember.
+  
 
 ### Version Control
  [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) version 2.1.4
